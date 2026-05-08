@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Style Closet — luxury font mockups</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600;700&family=Tenor+Sans&family=Bodoni+Moda:wght@400;500;600;700;800&family=Italiana&family=Cinzel:wght@400;500;600;700&family=Cormorant:wght@300;400;500;600;700&family=Libre+Caslon+Text:wght@400;700&family=Forum&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f3eee5;
+        --paper: #f3eee5;
+        --closet-bg: #f3eee5;
+        --ink: #111;
+        --ink-soft: #555;
+        --line: #d8d2c7;
+        --bubble: #ece4d4;
+      }
+
+      * { box-sizing: border-box; }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #1f1c19;
+        color: #f4f0ea;
+        font-family: 'Inter', system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      header {
+        text-align: center;
+        padding: 36px 24px 8px;
+      }
+
+      header h1 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        font-size: 26px;
+        margin: 0 0 6px;
+      }
+
+      header p {
+        margin: 0;
+        font-size: 13px;
+        color: #b8b0a4;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+        gap: 28px;
+        padding: 32px;
+        max-width: 1800px;
+        margin: 0 auto;
+      }
+
+      .variant {
+        background: #2a2724;
+        border-radius: 18px;
+        padding: 20px;
+        border: 1px solid #3a3530;
+      }
+
+      .variant-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-bottom: 14px;
+      }
+
+      .variant-meta .label {
+        font-size: 10px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: #a89e8e;
+      }
+
+      .variant-meta .name {
+        font-size: 17px;
+        color: #f4f0ea;
+        font-weight: 500;
+        font-family: 'Inter', sans-serif;
+      }
+
+      .variant-meta .stack {
+        font-size: 11px;
+        color: #8a8275;
+      }
+
+      /* ---------------- Widget shell (FIXED layout, fonts vary by class) ---------------- */
+      .widget {
+        background: var(--bg);
+        border-radius: 12px;
+        overflow: hidden;
+        color: var(--ink);
+        font-family: var(--body, 'Inter', sans-serif);
+      }
+
+      .closet { padding: 18px 16px 10px; }
+
+      .closet-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .brand .title {
+        font-family: var(--display, 'Inter', sans-serif);
+        font-weight: var(--display-weight, 800);
+        letter-spacing: var(--display-tracking, 0.02em);
+        text-transform: uppercase;
+        font-size: var(--display-size, 22px);
+        line-height: 1;
+        margin: 0;
+        color: var(--ink);
+      }
+
+      .brand .powered {
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 9px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--ink);
+        margin-top: 6px;
+        font-weight: 500;
+      }
+
+      .closet-actions {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .closet-actions .ico {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 9px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink);
+        font-weight: 500;
+      }
+
+      .closet-actions svg { width: 14px; height: 14px; }
+
+      .closet-actions .x {
+        font-size: 18px;
+        font-weight: 300;
+        line-height: 1;
+        align-self: flex-start;
+      }
+
+      .favorites-row {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+
+      .favorites-row .heading {
+        font-family: var(--display, 'Inter', sans-serif);
+        font-weight: var(--display-weight, 800);
+        letter-spacing: var(--display-tracking, 0.02em);
+        text-transform: uppercase;
+        font-size: 14px;
+        margin: 0;
+        line-height: 1;
+      }
+
+      .favorites-row .sub {
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 11px;
+        color: var(--ink-soft);
+        margin-top: 4px;
+      }
+
+      .favorites-row .right {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 11px;
+        letter-spacing: 0.04em;
+        color: var(--ink);
+      }
+      .favorites-row .right .clear {
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        font-size: 10px;
+      }
+
+      .grid-ico {
+        width: 16px;
+        height: 16px;
+        display: inline-grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 2px;
+      }
+      .grid-ico span { background: var(--ink); }
+
+      .items {
+        display: flex;
+        gap: 8px;
+        overflow: hidden;
+      }
+
+      .item {
+        flex: 0 0 78px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .item .img {
+        aspect-ratio: 3 / 4;
+        background: #ece4d4;
+        border-radius: 1px;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .item.active .img {
+        outline: 1.5px solid var(--ink);
+        outline-offset: 0;
+      }
+
+      .item .img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .item .add {
+        background: var(--ink);
+        color: #fff;
+        border: none;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-weight: 500;
+        font-size: 8.5px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 7px 4px;
+        line-height: 1.25;
+        border-radius: 1px;
+      }
+
+      .item.active .add { visibility: hidden; }
+
+      .item.empty .img {
+        background: transparent;
+        border: 1px dashed #cdc4b3;
+      }
+      .item.empty .img::after {
+        content: 'Add to Look';
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 9px;
+        color: var(--ink-soft);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .item.empty .add { visibility: hidden; }
+
+      .add-style {
+        margin-top: 14px;
+        display: inline-block;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-weight: 500;
+        font-size: 11px;
+        letter-spacing: 0.04em;
+        border: 1px solid var(--ink);
+        background: transparent;
+        color: var(--ink);
+        padding: 8px 14px;
+        border-radius: 1px;
+      }
+
+      .looks-strip {
+        display: flex;
+        gap: 8px;
+        margin-top: 14px;
+        padding: 0 2px;
+      }
+      .looks-strip .look {
+        flex: 1;
+        height: 14px;
+        border: 1px solid var(--ink);
+        border-bottom: none;
+        border-radius: 4px 4px 0 0;
+      }
+
+      /* ---------------- Chat sheet ---------------- */
+      .chat {
+        background: var(--paper);
+        border-top: 1px solid #e3dccc;
+        border-top-left-radius: 18px;
+        border-top-right-radius: 18px;
+        margin-top: 6px;
+        padding: 8px 16px 18px;
+        position: relative;
+      }
+
+      .chat-handle {
+        width: 36px;
+        height: 4px;
+        border-radius: 4px;
+        background: #1f1c19;
+        margin: 6px auto 14px;
+      }
+
+      .chat-close {
+        position: absolute;
+        top: 14px;
+        right: 16px;
+        font-size: 16px;
+        color: var(--ink);
+        font-weight: 300;
+      }
+
+      .ai-msg {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 4px;
+      }
+
+      .ai-msg .avatar {
+        flex: 0 0 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: #ece4d4;
+        display: grid;
+        place-items: center;
+      }
+      .ai-msg .avatar svg {
+        width: 14px;
+        height: 14px;
+        color: var(--ink);
+      }
+
+      .ai-msg .bubble {
+        background: var(--bubble);
+        border-radius: 4px;
+        padding: 11px 14px;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 14px;
+        color: var(--ink);
+        font-weight: 500;
+        max-width: 80%;
+      }
+
+      .chips {
+        margin-top: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .chip {
+        background: transparent;
+        border: 1px solid var(--ink);
+        color: var(--ink);
+        padding: 9px 16px;
+        border-radius: 2px;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+      }
+
+      .composer {
+        margin-top: 22px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: #fff;
+        border: 1px solid #e3dccd;
+        border-radius: 4px;
+        padding: 4px 4px 4px 14px;
+      }
+
+      .composer input {
+        flex: 1;
+        background: transparent;
+        border: none;
+        outline: none;
+        padding: 11px 0;
+        font-family: var(--body, 'Inter', sans-serif);
+        font-size: 14px;
+        color: var(--ink);
+      }
+
+      .composer .send {
+        width: 38px;
+        height: 38px;
+        border-radius: 4px;
+        background: #c9c1b1;
+        border: none;
+        display: grid;
+        place-items: center;
+      }
+      .composer .send svg {
+        width: 16px;
+        height: 16px;
+        color: #fff;
+      }
+
+      /* ---------------- Playground ---------------- */
+      .playground {
+        max-width: 1400px;
+        margin: 8px auto 32px;
+        padding: 0 32px;
+      }
+
+      .playground-inner {
+        background: #2a2724;
+        border: 1px solid #3a3530;
+        border-radius: 18px;
+        padding: 24px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+        align-items: start;
+      }
+
+      @media (max-width: 900px) {
+        .playground-inner { grid-template-columns: 1fr; }
+      }
+
+      .pg-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 22px;
+        font-weight: 600;
+        color: #f4f0ea;
+        margin-bottom: 6px;
+      }
+
+      .pg-help {
+        font-size: 13px;
+        color: #b8b0a4;
+        margin: 0 0 18px;
+      }
+
+      .pg-help a {
+        color: #f4f0ea;
+        text-decoration: underline;
+      }
+
+      .playground-controls label {
+        display: block;
+        font-size: 11px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #a89e8e;
+        margin-bottom: 14px;
+      }
+
+      .playground-controls input {
+        margin-top: 6px;
+        width: 100%;
+        background: #1f1c19;
+        border: 1px solid #3a3530;
+        border-radius: 6px;
+        color: #f4f0ea;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        padding: 10px 12px;
+        outline: none;
+      }
+
+      .playground-controls input:focus { border-color: #6a6258; }
+
+      #pg-apply {
+        background: #f4f0ea;
+        color: #1f1c19;
+        border: none;
+        border-radius: 6px;
+        padding: 10px 18px;
+        font-family: 'Inter', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        cursor: pointer;
+      }
+
+      .pg-presets {
+        margin-top: 20px;
+      }
+
+      .pg-presets-label {
+        font-size: 10px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: #8a8275;
+        margin-bottom: 8px;
+      }
+
+      .pg-preset-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .pg-preset-list button {
+        background: #1f1c19;
+        border: 1px solid #3a3530;
+        color: #f4f0ea;
+        font-family: 'Inter', sans-serif;
+        font-size: 12px;
+        padding: 6px 10px;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .pg-preset-list button:hover { background: #3a3530; }
+
+      .section-heading {
+        font-family: 'Playfair Display', serif;
+        font-weight: 500;
+        text-align: center;
+        margin: 36px 0 0;
+        font-size: 22px;
+        color: #f4f0ea;
+      }
+
+      /* ---------------- Variants (FONT CHANGES ONLY) ---------------- */
+      .v-current {
+        --display: 'Inter', sans-serif;
+        --display-weight: 800;
+        --display-tracking: 0.02em;
+        --display-size: 22px;
+        --body: 'Inter', sans-serif;
+      }
+      .v-playfair {
+        --display: 'Playfair Display', serif;
+        --display-weight: 700;
+        --display-tracking: 0.01em;
+        --display-size: 26px;
+        --body: 'Inter', sans-serif;
+      }
+      .v-cormorant {
+        --display: 'Cormorant Garamond', serif;
+        --display-weight: 600;
+        --display-tracking: 0.06em;
+        --display-size: 24px;
+        --body: 'Montserrat', sans-serif;
+      }
+      .v-dmserif {
+        --display: 'DM Serif Display', serif;
+        --display-weight: 400;
+        --display-tracking: 0.005em;
+        --display-size: 26px;
+        --body: 'DM Sans', sans-serif;
+      }
+      .v-bodoni {
+        --display: 'Bodoni Moda', serif;
+        --display-weight: 700;
+        --display-tracking: 0.04em;
+        --display-size: 22px;
+        --body: 'Inter', sans-serif;
+      }
+      .v-italiana {
+        --display: 'Italiana', serif;
+        --display-weight: 400;
+        --display-tracking: 0.16em;
+        --display-size: 26px;
+        --body: 'Tenor Sans', sans-serif;
+      }
+      .v-cinzel {
+        --display: 'Cinzel', serif;
+        --display-weight: 500;
+        --display-tracking: 0.14em;
+        --display-size: 18px;
+        --body: 'Cormorant', serif;
+      }
+      .v-forum {
+        --display: 'Forum', serif;
+        --display-weight: 400;
+        --display-tracking: 0.16em;
+        --display-size: 24px;
+        --body: 'Libre Caslon Text', serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Style Closet — luxury font studies</h1>
+      <p>Same widget, eight font directions. Layout / colors / spacing identical.</p>
+    </header>
+
+    <section class="playground">
+      <div class="playground-inner">
+        <div class="playground-controls">
+          <div class="pg-title">Try any Google Font</div>
+          <p class="pg-help">
+            Browse <a href="https://fonts.google.com/?categoryFilters=Feeling:%2FExpressive%2FElegant" target="_blank" rel="noopener">fonts.google.com</a>,
+            find one you like, paste its name below, and see it applied to the widget instantly.
+          </p>
+
+          <label>
+            Display font (headings)
+            <input id="pg-display" type="text" placeholder="e.g. Cormorant Garamond" value="Cormorant Garamond" />
+          </label>
+
+          <label>
+            Body font (everything else)
+            <input id="pg-body" type="text" placeholder="e.g. Montserrat" value="Montserrat" />
+          </label>
+
+          <button id="pg-apply">Apply</button>
+
+          <div class="pg-presets">
+            <div class="pg-presets-label">Quick try</div>
+            <div class="pg-preset-list">
+              <button data-d="Didone" data-b="Inter">Didone + Inter</button>
+              <button data-d="Marcellus" data-b="Inter">Marcellus + Inter</button>
+              <button data-d="Cormorant Infant" data-b="Montserrat">Cormorant Infant</button>
+              <button data-d="Fraunces" data-b="Inter">Fraunces + Inter</button>
+              <button data-d="Prata" data-b="Inter">Prata + Inter</button>
+              <button data-d="Cardo" data-b="Inter">Cardo + Inter</button>
+              <button data-d="EB Garamond" data-b="Montserrat">EB Garamond</button>
+              <button data-d="Marcellus SC" data-b="Inter">Marcellus SC</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="playground-preview">
+          <div class="widget v-playground" id="playground-widget"></div>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-heading">Eight curated directions</h2>
+    <div class="grid" id="grid"></div>
+
+    <script>
+      const variants = [
+        { cls: 'v-current',   name: 'Current (Inter)',             stack: 'Display: Inter 800 · Body: Inter',                tag: 'baseline' },
+        { cls: 'v-playfair',  name: 'Playfair + Inter',            stack: 'Display: Playfair Display · Body: Inter',         tag: 'editorial classic' },
+        { cls: 'v-cormorant', name: 'Cormorant + Montserrat',      stack: 'Display: Cormorant Garamond · Body: Montserrat',  tag: 'soft, romantic' },
+        { cls: 'v-dmserif',   name: 'DM Serif Display + DM Sans',  stack: 'Display: DM Serif Display · Body: DM Sans',       tag: 'modern editorial' },
+        { cls: 'v-bodoni',    name: 'Bodoni Moda + Inter',         stack: 'Display: Bodoni Moda · Body: Inter',              tag: 'Vogue / high contrast' },
+        { cls: 'v-italiana',  name: 'Italiana + Tenor Sans',       stack: 'Display: Italiana · Body: Tenor Sans',            tag: 'thin couture' },
+        { cls: 'v-cinzel',    name: 'Cinzel + Cormorant',          stack: 'Display: Cinzel · Body: Cormorant',               tag: 'engraved, formal' },
+        { cls: 'v-forum',     name: 'Forum + Libre Caslon',        stack: 'Display: Forum · Body: Libre Caslon Text',        tag: 'old-world boutique' },
+      ];
+
+      const widgetHTML = `
+        <div class="closet">
+          <div class="closet-top">
+            <div class="brand">
+              <h2 class="title">Style Closet</h2>
+              <div class="powered">Powered by GetStyled™</div>
+            </div>
+            <div class="closet-actions">
+              <div class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15a4 4 0 0 1-4 4H8l-5 4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M12 9v6M9 12h6"/></svg>
+                <span>Feedback</span>
+              </div>
+              <div class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                <span>Acct</span>
+              </div>
+              <div class="x">×</div>
+            </div>
+          </div>
+
+          <div class="favorites-row">
+            <div class="left">
+              <h3 class="heading">Favorites</h3>
+              <div class="sub">Tap an item to style it</div>
+            </div>
+            <div class="right">
+              <span>1/4</span>
+              <span class="clear">Clear</span>
+              <span class="grid-ico"><span></span><span></span><span></span><span></span></span>
+            </div>
+          </div>
+
+          <div class="items">
+            <div class="item active">
+              <div class="img"><img alt="" src="https://images.unsplash.com/photo-1551803091-e20673f15770?auto=format&fit=crop&w=160&q=70"/></div>
+              <button class="add">+ Add to Look</button>
+            </div>
+            <div class="item">
+              <div class="img"><img alt="" src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=160&q=70"/></div>
+              <button class="add">+ Add to Look</button>
+            </div>
+            <div class="item">
+              <div class="img"><img alt="" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=160&q=70"/></div>
+              <button class="add">+ Add to Look</button>
+            </div>
+            <div class="item">
+              <div class="img"><img alt="" src="https://images.unsplash.com/photo-1581338834647-b0fb40704e21?auto=format&fit=crop&w=160&q=70"/></div>
+              <button class="add">+ Add to Look</button>
+            </div>
+            <div class="item empty">
+              <div class="img"></div>
+              <button class="add">+ Add to Look</button>
+            </div>
+          </div>
+
+          <button class="add-style">+ Add Style</button>
+
+          <div class="looks-strip">
+            <div class="look"></div>
+            <div class="look"></div>
+          </div>
+        </div>
+
+        <div class="chat">
+          <div class="chat-handle"></div>
+          <div class="chat-close">×</div>
+
+          <div class="ai-msg">
+            <div class="avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l1.7 5.3L19 9l-5.3 1.7L12 16l-1.7-5.3L5 9l5.3-1.7z"/></svg>
+            </div>
+            <div class="bubble">Where are you wearing this?</div>
+          </div>
+
+          <div class="chips">
+            <button class="chip">Business</button>
+            <button class="chip">Daytime</button>
+            <button class="chip">Evening</button>
+            <button class="chip">Event</button>
+            <button class="chip">Vacation</button>
+            <button class="chip">Date Night</button>
+          </div>
+
+          <div class="composer">
+            <input placeholder="Ask Jill" />
+            <button class="send">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 11.5L21 3l-8.5 18-2-8z"/></svg>
+            </button>
+          </div>
+        </div>
+      `;
+
+      const grid = document.getElementById('grid');
+      variants.forEach((v) => {
+        const card = document.createElement('div');
+        card.className = 'variant';
+        card.innerHTML = `
+          <div class="variant-meta">
+            <div class="label">${v.tag}</div>
+            <div class="name">${v.name}</div>
+            <div class="stack">${v.stack}</div>
+          </div>
+          <div class="widget ${v.cls}">${widgetHTML}</div>
+        `;
+        grid.appendChild(card);
+      });
+
+      // ---------------- Playground (live Google Fonts) ----------------
+      const playground = document.getElementById('playground-widget');
+      playground.innerHTML = widgetHTML;
+
+      const loadedFonts = new Set();
+      function loadGoogleFont(name) {
+        if (!name || loadedFonts.has(name)) return;
+        loadedFonts.add(name);
+        const link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href =
+          'https://fonts.googleapis.com/css2?family=' +
+          encodeURIComponent(name).replace(/%20/g, '+') +
+          ':wght@300;400;500;600;700;800&display=swap';
+        document.head.appendChild(link);
+      }
+
+      function applyPlaygroundFont(displayName, bodyName) {
+        loadGoogleFont(displayName);
+        loadGoogleFont(bodyName);
+        // light heuristic for size/tracking based on category
+        const isSerif = /serif|garamond|cormorant|playfair|bodoni|didone|fraunces|prata|cardo|caslon|marcellus|italiana|cinzel|forum|infant|libre/i.test(
+          displayName,
+        );
+        playground.style.setProperty('--display', `'${displayName}', ${isSerif ? 'serif' : 'sans-serif'}`);
+        playground.style.setProperty('--display-weight', isSerif ? '600' : '700');
+        playground.style.setProperty('--display-tracking', isSerif ? '0.04em' : '0.02em');
+        playground.style.setProperty('--display-size', '24px');
+        playground.style.setProperty('--body', `'${bodyName}', sans-serif`);
+      }
+
+      const dInput = document.getElementById('pg-display');
+      const bInput = document.getElementById('pg-body');
+      document.getElementById('pg-apply').addEventListener('click', () =>
+        applyPlaygroundFont(dInput.value.trim(), bInput.value.trim()),
+      );
+      [dInput, bInput].forEach((el) =>
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') applyPlaygroundFont(dInput.value.trim(), bInput.value.trim());
+        }),
+      );
+
+      document.querySelectorAll('.pg-preset-list button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          dInput.value = btn.dataset.d;
+          bInput.value = btn.dataset.b;
+          applyPlaygroundFont(btn.dataset.d, btn.dataset.b);
+        });
+      });
+
+      // initial apply
+      applyPlaygroundFont(dInput.value, bInput.value);
+    </script>
+  </body>
+</html>
